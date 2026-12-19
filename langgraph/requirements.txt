@@ -1,0 +1,12 @@
+streamlit 
+langchain 
+sentence-transformers
+langchain-groq
+dotenv
+langchain-classic
+langchain-community
+langchain-experimental
+langchain-huggingface
+langchain-tavily
+yfinance
+langchain-chroma

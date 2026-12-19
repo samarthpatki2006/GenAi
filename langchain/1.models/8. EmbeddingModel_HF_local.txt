@@ -1,0 +1,14 @@
+//Note: This installs the models locally
+
+from langchain_huggingface import HuggingFaceEmbeddings
+
+embeddings_model = HuggingFaceEmbeddings(
+  model_name="sentence-transformers/all-MiniLM-L6-v2"
+)
+
+vectors = embeddings_model.embed_documents([
+  "I love machine learning",
+  "I love deep learning"
+])
+
+print(vectors)

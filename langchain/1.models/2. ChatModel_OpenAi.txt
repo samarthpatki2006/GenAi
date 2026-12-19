@@ -1,0 +1,10 @@
+from langchain_openai import ChatOpenAi 
+from dotenv import load_dotenv 
+
+load_dotenv();//Load OPENAI_API_KEY
+
+model=ChatOpenAi(mode="gpt-4",temperature=0.2,max_output_tokens=100);
+res=model.invoke("prompt");
+
+//res also contains metadata of the response
+print(res.content);

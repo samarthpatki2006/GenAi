@@ -1,0 +1,55 @@
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Testing & coverage
+htmlcov/
+.coverage*
+coverage.xml
+.pytest_cache/
+
+# Type checking
+.mypy_cache/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker / data
+/data/
+docker-data/
+
+# Cache
+cache/
+logs/
+outputs/   
+
+notes.pdf
+
+6.loaders/files
+3.outputs/notes.txt

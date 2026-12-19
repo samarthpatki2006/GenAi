@@ -1,0 +1,8 @@
+from langchain_groq import ChatGroq
+from dotenv import load_dotenv
+
+load_dotenv();//Load GROQ_API_KEY
+
+model=ChatGroq(model="gpt-3",temperature=0.2,max_output_tokens=100);
+res=model.invoke("query");
+print(res.content)

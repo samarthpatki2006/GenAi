@@ -1,0 +1,13 @@
+//This model is installed from pip, we use encode instead of embed
+from sentence_transformers import SentenceTransformer
+
+model = SentenceTransformer(
+    "sentence-transformers/all-MiniLM-L6-v2"
+)
+
+embeddings = model.encode([
+    "I love machine learning",
+    "I love deep learning"
+])
+
+print(embeddings)

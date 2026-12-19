@@ -1,0 +1,12 @@
+from langchain_openai import OpenAiEmbeddings
+from dotenv import load_dotenv
+
+load_dotenv()
+
+embedding=OpenAiEmbeddings(model="",dimension=32);
+vector=embedding.embed_query("Text");
+print(vector)
+
+documents=[[],[]];
+vector=embedding.embed_documents(documents);
+print(vector)

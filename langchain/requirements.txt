@@ -1,0 +1,12 @@
+streamlit 
+langchain 
+sentence-transformers
+langchain_groq
+dotenv
+langchain-classic
+langchain-community
+PyPDF
+bs4
+youtube-transcript-api
+langchain-experimental
+langchain-huggingface

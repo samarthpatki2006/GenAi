@@ -1,0 +1,19 @@
+//This installs the model locally
+
+from langchain_huggingface import ChatHuggingFace, HuggingFacePipeline
+from dotenv import load_dotenv
+
+load_dotenv();
+
+llm=HuggingFacePipeline(
+  repo_id="",
+  task="text-generation",
+  pipeline_kwargs=dict(
+    temperature=0.1,
+    max_output_tokens=100
+  )
+)
+model=ChatHuggingFace(llm);
+
+res=model.invoke(prompt);
+print(res.content)

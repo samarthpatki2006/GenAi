@@ -1,0 +1,9 @@
+from langchain_openai import OpenAi 
+from dotenv import load_dotenv 
+
+load_dotenv();//Load OPENAI_API_KEY
+
+llm=OpenAi(mode="gpt-4",temperature=0.2,max_output_tokens=100);
+res=llm.invoke("prompt");
+
+print(res);
