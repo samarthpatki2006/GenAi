@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "name": "Aanya Rao",
+        "age": 24,
+        "city": "Bengaluru",
+        "blood_group": "O+",
+        "is_active": true
+    },
+    {
+        "id": 2,
+        "name": "Arjun Mehta",
+        "age": 38,
+        "city": "Mumbai",
+        "blood_group": "A+",
+        "is_active": true
+    },
+    {
+        "id": 3,
+        "name": "Diya Nair",
+        "age": 31,
+        "city": "Bengaluru",
+        "blood_group": "B+",
+        "is_active": false
+    },
+    {
+        "id": 4,
+        "name": "Kabir Shah",
+        "age": 45,
+        "city": "Pune",
+        "blood_group": "O-",
+        "is_active": true
+    },
+    {
+        "id": 5,
+        "name": "Meera Iyer",
+        "age": 62,
+        "city": "Bengaluru",
+        "blood_group": "A+",
+        "is_active": true
+    },
+    {
+        "id": 6,
+        "name": "Rohan Das",
+        "age": 29,
+        "city": "Mumbai",
+        "blood_group": null,
+        "is_active": false
+    },
+    {
+        "id": 7,
+        "name": "Tara Singh",
+        "age": 53,
+        "city": "Pune",
+        "blood_group": "AB+",
+        "is_active": true
+    },
+    {
+        "id": 8,
+        "name": "Vihaan Kumar",
+        "age": 17,
+        "city": "Mumbai",
+        "blood_group": "B+",
+        "is_active": true
+    },
+    {
+        "id": 9,
+        "name": "Alice",
+        "age": 34,
+        "city": "Manipal",
+        "blood_group": "B+",
+        "is_active": true
+    }
+]
