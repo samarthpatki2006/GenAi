@@ -1,0 +1,62 @@
+import os
+import sqlite3
+from fastmcp import fastmcp
+
+DB_PATH=os.path.join(os.path.dirname(__file__),"expenses.db)
+
+mcp=FastMCP("ExpenseTracket)
+
+def init_db():
+  with sqlite3.connect(DB_PATH) as c:
+    c.execute(""" 
+    CREATE TABLE IF NOT EXISTS expenses(
+      id iNTEGER PRIMARY KEY AUTOINCREMENT,
+      date DATE not null,
+      amount REAL not null.
+      category TEXT not null,
+      subcategory TEXT default '',
+      note TEXT default ''
+    )""")
+init_db()
+
+@mcp.tool()
+def add_expense(date, amount, category, subcategory="",note=""):
+  """Create a new expense in the db"""
+  with sqlite3.connect(DB_PATH) as c:
+    cur=c.execute(
+      "INSERT INTO expenses(date,amount,category,subcategory,note) values (?,?,?,?,?)" ,(date,amount,category,subcategory,note)
+    )
+  return {"status":"ok", "id":cur.lastrowid}
+
+@mcp.tool()
+def list_expenses():
+  """Lists down all the expenses from the db"""
+  with sqlite3.connect(DB_PATH) as c:
+    cur=c.execute(
+      "select id,date,amount,category, subcategory,note from expenses order by id asc"
+    )
+    cols=[d[0] for d in cur.description]
+    return [dict(zip(cols,r)) for r in cur.fetchall()]
+
+@mcp.tool()
+def list_expenses_date(start_date,end_date):
+  """Lists down all the expenditures during a particular period""" 
+  with sqlite3.connect(DB_PATH) as c:
+    cur=c.execute(
+      "select id,date,amount,category, subcategory,note from expenses where date between ? and  ?order by id asc",(start_date,end_date)
+    )
+    cols=[d[0] for d in cur.description]
+    return [dict(zip(cols,r)) for r in cur.fetchall()]
+
+
+@mcp.tool()
+def summarize(start_date,end_date,category):
+  """Summarizes expenses by category within an inclusive date range.""" 
+  with sqlite3.connect(DB_PATH) as c:
+    cur=c.execute(
+      "select category,sum(amount) as total_amount from expenses where date between ? and  ? and category=? order by id asc",(start_date,end_date,category)
+    )
+    cols=[d[0] for d in cur.description]
+    return [dict(zip(cols,r)) for r in cur.fetchall()]
+if __name__=="__main":
+  mcp.run()
