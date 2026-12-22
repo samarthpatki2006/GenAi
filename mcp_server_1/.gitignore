@@ -1,0 +1,4 @@
+notes.txt
+src/mcp_server/expenses.db
+src/mcp_server/__pycache__
+src/mcp_server/__init__.py

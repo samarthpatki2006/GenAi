@@ -1,7 +1,9 @@
+
 [project]
 name = "mcp-server"
 version = "0.1.0"
-description = "MCP Server"
+description = "Expense Tracker MCP Server"
+readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "fastmcp==2.14.3",
@@ -9,7 +11,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp_server = "mcp_server.main:main"
+mcp-server = "mcp_server.main:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]

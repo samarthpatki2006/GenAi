@@ -1,6 +1,6 @@
 import os
 import sqlite3
-from fastmcp import FastMCP
+from fastmcp import FastMCP # type: ignore
 from datetime import date, timedelta
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "expenses.db")
@@ -137,5 +137,10 @@ def categories():
   # Read fresh each time so you can edit the file without restarting
   with open(CATEGORIES_PATH, "r", encoding="utf-8") as f:
     return f.read()
-if __name__ == "__main__":
+
+  
+def main():
   mcp.run()
+
+if __name__ == "__main__":
+  main()
