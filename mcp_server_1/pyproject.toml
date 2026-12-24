@@ -1,17 +1,18 @@
-
 [project]
 name = "mcp-server"
 version = "0.1.0"
-description = "Expense Tracker MCP Server"
+description = "Add your description here"
 readme = "README.md"
+authors = [
+    { name = "anonymous-2006", email = "samarthrpatki@gmail.com" }
+]
 requires-python = ">=3.11"
 dependencies = [
-    "fastmcp==2.14.3",
-    "packaging>=26.4",
+    "fastmcp>=4.2.11",
 ]
 
 [project.scripts]
-mcp-server = "mcp_server.main:main"
+mcp-server = "mcp_server:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
