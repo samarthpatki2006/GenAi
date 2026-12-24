@@ -1,5 +1,5 @@
 [project]
-name = "mcp-with-client"
+name = "mcp-client"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -7,10 +7,17 @@ authors = [
     { name = "anonymous-2006", email = "samarthrpatki@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "fastmcp>=3.4.17",
+    "langchain>=1.7.1",
+    "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.2",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.69.0",
+]
 
 [project.scripts]
-mcp-with-client = "mcp_with_client:main"
+mcp-client = "mcp_client:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
